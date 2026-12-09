@@ -1,8 +1,8 @@
 {
-  "target_cluster": "_(điền)_",
-  "hypothesis": "_(điền)_",
-  "lesson": "_(điền)_",
-  "evidence_task_ids": [],
-  "predicted_delta_pp": null,
-  "predicted_token_change_pct": null
+  "target_cluster": "chunk:edge_empty",
+  "hypothesis": "Prompt v0 chỉ có quy tắc riêng cho paginate, parse_ts, round_money, normalize_name, merge_config; các họ không có quy tắc (chunk, dedupe, moving_average) qua test công khai nhưng trượt ca biên vì bản vá chỉ sửa ca được báo và giữ logic sai của mã gốc (bỏ lô cuối, sorted(set), thiếu cửa sổ cuối). Nêu rõ hợp đồng ca biên của từng họ sẽ sửa được các cụm này mà không đụng họ khác.",
+  "lesson": "When chunking items into batches, keep the final partial batch and raise ValueError for empty input or a nonpositive size. When deduplicating, keep the first occurrence of each item in encounter order instead of sorting, support unhashable items such as lists, apply reverse to that order, and drop the configured sentinel. For moving averages, include the last full window and raise ValueError for a nonpositive window or a window longer than the input, including empty input.",
+  "evidence_task_ids": ["dev-chunk-50ce085b3a", "dev-chunk-5a0b7d48d0", "dev-chunk-f227677edf"],
+  "predicted_delta_pp": 20,
+  "predicted_token_change_pct": 6
 }
