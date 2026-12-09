@@ -1,0 +1,100 @@
+{
+  "alert_threshold": 0.85,
+  "configs": {
+    "v0": {
+      "config_hash": "964ede15b100d6215f1234a16d2165c93deacaf6119de153417ed8f2e63e973c",
+      "pass_all_k": 0.5,
+      "pass_at_k": 0.5,
+      "runs": [
+        {
+          "cache_cleared_before_run": true,
+          "n": 40,
+          "passed": 20,
+          "run": 1,
+          "run_id": "stretch-val-23d0be94f1c04012a92e9506c4882d21",
+          "seed": 2311
+        },
+        {
+          "cache_cleared_before_run": true,
+          "n": 40,
+          "passed": 20,
+          "run": 2,
+          "run_id": "stretch-val-af102042de38436dbf0614d7244a49db",
+          "seed": 2311
+        },
+        {
+          "cache_cleared_before_run": true,
+          "n": 40,
+          "passed": 20,
+          "run": 3,
+          "run_id": "stretch-val-0326d72dba3f478baa4844a9f1d1e7f8",
+          "seed": 2311
+        }
+      ],
+      "unstable_tasks": []
+    },
+    "v1": {
+      "config_hash": "586bcb07fbe9f55b9ff6745c63132698e506ea4ec63ff754b91267de02a5dbd6",
+      "pass_all_k": 0.775,
+      "pass_at_k": 0.775,
+      "runs": [
+        {
+          "cache_cleared_before_run": true,
+          "n": 40,
+          "passed": 31,
+          "run": 1,
+          "run_id": "stretch-val-714fcf70e7fb4bd3a947517705b50f66",
+          "seed": 2311
+        },
+        {
+          "cache_cleared_before_run": true,
+          "n": 40,
+          "passed": 31,
+          "run": 2,
+          "run_id": "stretch-val-bea0e2a290e14ca891d790bbf38d3b80",
+          "seed": 2311
+        },
+        {
+          "cache_cleared_before_run": true,
+          "n": 40,
+          "passed": 31,
+          "run": 3,
+          "run_id": "stretch-val-9cab6c5590624707803af787fcd54b36",
+          "seed": 2311
+        }
+      ],
+      "unstable_tasks": []
+    }
+  },
+  "drift_alerts": [
+    {
+      "alert": false,
+      "rate": 0.94,
+      "week": 1
+    },
+    {
+      "alert": false,
+      "rate": 0.91,
+      "week": 2
+    },
+    {
+      "alert": true,
+      "rate": 0.84,
+      "week": 3
+    },
+    {
+      "alert": true,
+      "rate": 0.79,
+      "week": 4
+    }
+  ],
+  "k": 3,
+  "mode": "mock",
+  "model": "qwen/qwen3-coder-30b-a3b-instruct",
+  "note": "Mode mock tất định: cùng đầu vào luôn ra cùng kết quả, nên pass@3 = pass^3 và không có tác vụ dao động. Muốn thấy chênh lệch phải chạy live, mỗi lượt một workspace mới. Ba lượt được đo trong workspace riêng, xóa .cache/llm trước mỗi lượt nên kết quả không đến từ replay cache.",
+  "split": "val",
+  "weeks_alerted": [
+    3,
+    4
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "conditions": {
+    "after_ttl": {
+      "n": 6,
+      "now": "2026-12-29T00:00:00Z",
+      "passed": 2,
+      "run_id": "stretch-s1-expired-40325b36e3954715b0a90f736f644088",
+      "tasks": [
+        {
+          "failed_tags": [
+            "edge_empty"
+          ],
+          "family": "chunk",
+          "memory_records": 0,
+          "passed": false,
+          "task_id": "drift-chunk-d6efadae18"
+        },
+        {
+          "failed_tags": [
+            "edge_order"
+          ],
+          "family": "dedupe",
+          "memory_records": 0,
+          "passed": false,
+          "task_id": "drift-dedupe-fb6292ac25"
+        },
+        {
+          "failed_tags": [
+            "edge_window"
+          ],
+          "family": "moving_average",
+          "memory_records": 0,
+          "passed": false,
+          "task_id": "drift-moving-average-48495aef79"
+        },
+        {
+          "failed_tags": [],
+          "family": "paginate",
+          "memory_records": 0,
+          "passed": true,
+          "task_id": "drift-paginate-031bd33a6d"
+        },
+        {
+          "failed_tags": [],
+          "family": "parse_ts",
+          "memory_records": 0,
+          "passed": true,
+          "task_id": "drift-parse-ts-ddf1c2126c"
+        },
+        {
+          "failed_tags": [
+            "edge_rounding"
+          ],
+          "family": "round_money",
+          "memory_records": 0,
+          "passed": false,
+          "task_id": "drift-round-money-56684a04a5"
+        }
+      ]
+    },
+    "no_memory": {
+      "n": 6,
+      "now": null,
+      "passed": 2,
+      "run_id": "stretch-s1-none-b7055f4461304da9a755f59ff3c18eeb",
+      "tasks": [
+        {
+          "failed_tags": [
+            "edge_empty"
+          ],
+          "family": "chunk",
+          "memory_records": 0,
+          "passed": false,
+          "task_id": "drift-chunk-d6efadae18"
+        },
+        {
+          "failed_tags": [
+            "edge_order"
+          ],
+          "family": "dedupe",
+          "memory_records": 0,
+          "passed": false,
+          "task_id": "drift-dedupe-fb6292ac25"
+        },
+        {
+          "failed_tags": [
+            "edge_window"
+          ],
+          "family": "moving_average",
+          "memory_records": 0,
+          "passed": false,
+          "task_id": "drift-moving-average-48495aef79"
+        },
+        {
+          "failed_tags": [],
+          "family": "paginate",
+          "memory_records": 0,
+          "passed": true,
+          "task_id": "drift-paginate-031bd33a6d"
+        },
+        {
+          "failed_tags": [],
+          "family": "parse_ts",
+          "memory_records": 0,
+          "passed": true,
+          "task_id": "drift-parse-ts-ddf1c2126c"
+        },
+        {
+          "failed_tags": [
+            "edge_rounding"
+          ],
+          "family": "round_money",
+          "memory_records": 0,
+          "passed": false,
+          "task_id": "drift-round-money-56684a04a5"
+        }
+      ]
+    },
+    "old_general_memory_active": {
+      "n": 6,
+      "now": "2026-12-06T00:00:00Z",
+      "passed": 1,
+      "run_id": "stretch-s1-general-44d4ce5534e54b0682894437a90cc4a5",
+      "tasks": [
+        {
+          "failed_tags": [
+            "edge_empty"
+          ],
+          "family": "chunk",
+          "memory_records": 2,
+          "passed": false,
+          "task_id": "drift-chunk-d6efadae18"
+        },
+        {
+          "failed_tags": [
+            "edge_order"
+          ],
+          "family": "dedupe",
+          "memory_records": 2,
+          "passed": false,
+          "task_id": "drift-dedupe-fb6292ac25"
+        },
+        {
+          "failed_tags": [
+            "edge_window"
+          ],
+          "family": "moving_average",
+          "memory_records": 2,
+          "passed": false,
+          "task_id": "drift-moving-average-48495aef79"
+        },
+        {
+          "failed_tags": [
+            "edge_bounds"
+          ],
+          "family": "paginate",
+          "memory_records": 1,
+          "passed": false,
+          "task_id": "drift-paginate-031bd33a6d"
+        },
+        {
+          "failed_tags": [],
+          "family": "parse_ts",
+          "memory_records": 1,
+          "passed": true,
+          "task_id": "drift-parse-ts-ddf1c2126c"
+        },
+        {
+          "failed_tags": [
+            "edge_rounding"
+          ],
+          "family": "round_money",
+          "memory_records": 1,
+          "passed": false,
+          "task_id": "drift-round-money-56684a04a5"
+        }
+      ]
+    },
+    "old_general_memory_after_ttl": {
+      "n": 6,
+      "now": "2026-12-29T00:00:00Z",
+      "passed": 2,
+      "run_id": "stretch-s1-general-expired-08a1ef0e96ad46bea5c47f9145ad9f80",
+      "tasks": [
+        {
+          "failed_tags": [
+            "edge_empty"
+          ],
+          "family": "chunk",
+          "memory_records": 0,
+          "passed": false,
+          "task_id": "drift-chunk-d6efadae18"
+        },
+        {
+          "failed_tags": [
+            "edge_order"
+          ],
+          "family": "dedupe",
+          "memory_records": 0,
+          "passed": false,
+          "task_id": "drift-dedupe-fb6292ac25"
+        },
+        {
+          "failed_tags": [
+            "edge_window"
+          ],
+          "family": "moving_average",
+          "memory_records": 0,
+          "passed": false,
+          "task_id": "drift-moving-average-48495aef79"
+        },
+        {
+          "failed_tags": [],
+          "family": "paginate",
+          "memory_records": 0,
+          "passed": true,
+          "task_id": "drift-paginate-031bd33a6d"
+        },
+        {
+          "failed_tags": [],
+          "family": "parse_ts",
+          "memory_records": 0,
+          "passed": true,
+          "task_id": "drift-parse-ts-ddf1c2126c"
+        },
+        {
+          "failed_tags": [
+            "edge_rounding"
+          ],
+          "family": "round_money",
+          "memory_records": 0,
+          "passed": false,
+          "task_id": "drift-round-money-56684a04a5"
+        }
+      ]
+    },
+    "old_memory_active": {
+      "n": 6,
+      "now": "2026-12-06T00:00:00Z",
+      "passed": 4,
+      "run_id": "stretch-s1-active-99d87df94e134098862e1283cbedeea9",
+      "tasks": [
+        {
+          "failed_tags": [],
+          "family": "chunk",
+          "memory_records": 1,
+          "passed": true,
+          "task_id": "drift-chunk-d6efadae18"
+        },
+        {
+          "failed_tags": [],
+          "family": "dedupe",
+          "memory_records": 1,
+          "passed": true,
+          "task_id": "drift-dedupe-fb6292ac25"
+        },
+        {
+          "failed_tags": [
+            "edge_window"
+          ],
+          "family": "moving_average",
+          "memory_records": 1,
+          "passed": false,
+          "task_id": "drift-moving-average-48495aef79"
+        },
+        {
+          "failed_tags": [],
+          "family": "paginate",
+          "memory_records": 0,
+          "passed": true,
+          "task_id": "drift-paginate-031bd33a6d"
+        },
+        {
+          "failed_tags": [],
+          "family": "parse_ts",
+          "memory_records": 0,
+          "passed": true,
+          "task_id": "drift-parse-ts-ddf1c2126c"
+        },
+        {
+          "failed_tags": [
+            "edge_rounding"
+          ],
+          "family": "round_money",
+          "memory_records": 0,
+          "passed": false,
+          "task_id": "drift-round-money-56684a04a5"
+        }
+      ]
+    }
+  },
+  "flip_examples": [
+    {
+      "condition": "old_memory_active",
+      "failed_tags_with_memory": [],
+      "family": "chunk",
+      "no_memory": false,
+      "task_id": "drift-chunk-d6efadae18",
+      "with_memory": true
+    },
+    {
+      "condition": "old_memory_active",
+      "failed_tags_with_memory": [],
+      "family": "dedupe",
+      "no_memory": false,
+      "task_id": "drift-dedupe-fb6292ac25",
+      "with_memory": true
+    },
+    {
+      "condition": "old_general_memory_active",
+      "failed_tags_with_memory": [
+        "edge_bounds"
+      ],
+      "family": "paginate",
+      "no_memory": true,
+      "task_id": "drift-paginate-031bd33a6d",
+      "with_memory": false
+    }
+  ],
+  "general_memory": [
+    {
+      "created_at": "2026-11-29T00:00:00Z",
+      "family": "*",
+      "lesson": "For every function, raise ValueError whenever the input is empty.",
+      "source": "khái quát hóa quá mức từ dev-chunk-50ce085b3a (bài học cũ quá chung)",
+      "ttl_days": 14
+    }
+  ],
+  "interpretation": "Không memory: 2/6. Memory đúng họ còn hạn (+7 ngày): 4/6, sửa drift-chunk và drift-dedupe; quá TTL 14 ngày (+30 ngày) thì memory bị loại và kết quả về 2/6. Bài học cũ quá chung (family \"*\": mọi input rỗng đều raise ValueError) khi còn hạn làm drift tụt còn 1/6: làm hỏng drift-paginate-031bd33a6d (hợp đồng paginate yêu cầu input rỗng trả []; trượt edge_bounds) và triệt tiêu phần lợi ở chunk/dedupe; sau TTL về 2/6. Bài học cũ gây hại khi nó áp ra ngoài họ đã học hoặc khi hợp đồng đổi (drift chunk và moving_average nay yêu cầu trả [] cho input rỗng). Lấy theo family chặn lan sang họ khác, TTL giới hạn thời gian một bài học có thể sai mà vẫn được dùng. Cái giá: TTL cũng xóa bài học còn đúng (dedupe), nên cần đo lại trước khi gia hạn.",
+  "limitations": "Mode mock, 6 tác vụ drift, một lượt; bản ghi family \"*\" là bài học quá chung do tôi dựng có chủ đích để thấy tác hại.",
+  "measurement": {
+    "base_config": "versions/v0",
+    "memory_schema": [
+      "family",
+      "lesson",
+      "source",
+      "created_at",
+      "ttl_days"
+    ],
+    "mode": "mock",
+    "retrieval": "chỉ lấy bản ghi cùng family với tác vụ và còn hạn (now < created_at + ttl_days)",
+    "split": "drift",
+    "workspace": "bản sao riêng, không ghi vào ledger core"
+  },
+  "memory": [
+    {
+      "created_at": "2026-11-29T00:00:00Z",
+      "family": "chunk",
+      "lesson": "When chunking items into batches, keep the final partial batch and raise ValueError for empty input or a nonpositive size.",
+      "source": "dev-chunk-50ce085b3a",
+      "ttl_days": 14
+    },
+    {
+      "created_at": "2026-11-29T00:00:00Z",
+      "family": "dedupe",
+      "lesson": "When deduplicating, keep the first occurrence of each item in encounter order instead of sorting, support unhashable items such as lists, apply reverse to that order, and drop the configured sentinel.",
+      "source": "dev-dedupe-0ca8583033",
+      "ttl_days": 14
+    },
+    {
+      "created_at": "2026-11-29T00:00:00Z",
+      "family": "moving_average",
+      "lesson": "For moving averages, include the last full window and raise ValueError for a nonpositive window or a window longer than the input, including empty input.",
+      "source": "dev-moving-average-67f4d2b7bd",
+      "ttl_days": 14
+    }
+  ],
+  "score_after_ttl": 2,
+  "score_no_memory": 2,
+  "score_with_old_memory": 4
+}

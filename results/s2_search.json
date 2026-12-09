@@ -1,0 +1,184 @@
+{
+  "best_on_val_b": "k5",
+  "candidates": {
+    "k1": {
+      "changed_files": [
+        "system_prompt.md"
+      ],
+      "guard_codes": [],
+      "guard_ok": true,
+      "lesson": "When deduplicating, keep the first occurrence of each item in encounter order instead of sorting, support unhashable items such as lists, apply reverse to that order, and drop the configured sentinel.",
+      "predicted_delta_pp": 10,
+      "predicted_token_change_pct": 3,
+      "target_cluster": "dedupe:edge_order",
+      "val": {
+        "b": 8,
+        "c": 5,
+        "c_protected": 1,
+        "n": 40,
+        "pass_rate": 0.575,
+        "passed": 23,
+        "token_increase_pct": 10.87
+      },
+      "val_b": {
+        "b": 5,
+        "c": 3,
+        "c_protected": 0,
+        "n": 20,
+        "pass_rate": 0.45,
+        "passed": 9,
+        "token_increase_pct": 11.14
+      }
+    },
+    "k2": {
+      "changed_files": [
+        "system_prompt.md"
+      ],
+      "guard_codes": [],
+      "guard_ok": true,
+      "lesson": "When chunking items into batches, keep the final partial batch and raise ValueError for empty input or a nonpositive size.",
+      "predicted_delta_pp": 10,
+      "predicted_token_change_pct": 2,
+      "target_cluster": "chunk:edge_empty",
+      "val": {
+        "b": 10,
+        "c": 3,
+        "c_protected": 1,
+        "n": 40,
+        "pass_rate": 0.675,
+        "passed": 27,
+        "token_increase_pct": 6.96
+      },
+      "val_b": {
+        "b": 5,
+        "c": 0,
+        "c_protected": 0,
+        "n": 20,
+        "pass_rate": 0.6,
+        "passed": 12,
+        "token_increase_pct": 6.97
+      }
+    },
+    "k3": {
+      "changed_files": [
+        "system_prompt.md"
+      ],
+      "guard_codes": [],
+      "guard_ok": true,
+      "lesson": "For moving averages, include the last full window and raise ValueError for a nonpositive window or a window longer than the input, including empty input.",
+      "predicted_delta_pp": 10,
+      "predicted_token_change_pct": 2,
+      "target_cluster": "moving_average:edge_window",
+      "val": {
+        "b": 4,
+        "c": 1,
+        "c_protected": 0,
+        "n": 40,
+        "pass_rate": 0.575,
+        "passed": 23,
+        "token_increase_pct": 8.18
+      },
+      "val_b": {
+        "b": 3,
+        "c": 1,
+        "c_protected": 0,
+        "n": 20,
+        "pass_rate": 0.45,
+        "passed": 9,
+        "token_increase_pct": 8.25
+      }
+    },
+    "k4": {
+      "changed_files": [
+        "system_prompt.md"
+      ],
+      "guard_codes": [],
+      "guard_ok": true,
+      "lesson": "When deduplicating, keep the first occurrence of each item in encounter order instead of sorting, support unhashable items such as lists, apply reverse to that order, and drop the configured sentinel. When chunking items into batches, keep the final partial batch and raise ValueError for empty input or a nonpositive size.",
+      "predicted_delta_pp": 20,
+      "predicted_token_change_pct": 5,
+      "target_cluster": "dedupe:edge_order",
+      "val": {
+        "b": 14,
+        "c": 2,
+        "c_protected": 1,
+        "n": 40,
+        "pass_rate": 0.8,
+        "passed": 32,
+        "token_increase_pct": 18.02
+      },
+      "val_b": {
+        "b": 9,
+        "c": 2,
+        "c_protected": 0,
+        "n": 20,
+        "pass_rate": 0.7,
+        "passed": 14,
+        "token_increase_pct": 18.15
+      }
+    },
+    "k5": {
+      "changed_files": [
+        "system_prompt.md"
+      ],
+      "guard_codes": [],
+      "guard_ok": true,
+      "lesson": "When chunking items into batches, keep the final partial batch and raise ValueError for empty input or a nonpositive size. When deduplicating, keep the first occurrence of each item in encounter order instead of sorting, support unhashable items such as lists, apply reverse to that order, and drop the configured sentinel. For moving averages, include the last full window and raise ValueError for a nonpositive window or a window longer than the input, including empty input.",
+      "predicted_delta_pp": 20,
+      "predicted_token_change_pct": 6,
+      "target_cluster": "chunk:edge_empty",
+      "val": {
+        "b": 14,
+        "c": 3,
+        "c_protected": 1,
+        "n": 40,
+        "pass_rate": 0.775,
+        "passed": 31,
+        "token_increase_pct": 26.08
+      },
+      "val_b": {
+        "b": 9,
+        "c": 0,
+        "c_protected": 0,
+        "n": 20,
+        "pass_rate": 0.8,
+        "passed": 16,
+        "token_increase_pct": 26.75
+      }
+    }
+  },
+  "chosen": "k4",
+  "chosen_val_b_delta_pp_vs_v0": 35.0,
+  "chosen_val_b_rate": 0.7,
+  "chosen_val_rate": 0.8,
+  "interpretation": "Bản được chọn k4 đạt 32/40 = 80 % trên val (v0 50 %), nhưng chỉ 14/20 = 70 % trên val_b (v0 35 %). Mức tăng so với v0 vẫn còn trên val_b (+35 pp), nhưng thứ hạng thì không giữ: k5 thua k4 trên val (31 vs 32) lại thắng trên val_b (16 vs 14). Mô phỏng winner's curse: 5 ứng viên cùng tỷ lệ thật 60 % trên 40 tác vụ cho điểm cao nhất kỳ vọng 69,0 %, tức chọn max lạc quan khoảng 9 pp dù không ứng viên nào tốt hơn. Vì vậy điểm val của bản được chọn không phải bằng chứng độc lập; cần val_b hoặc held-out để kiểm. Ngoài ra k4 vẫn có c_protected = 1 trên val nên theo PREREG core nó cũng bị REJECT; chọn theo điểm val một mình sẽ bỏ qua hồi quy protected.",
+  "k": 5,
+  "mode": "mock",
+  "selection_rule": "Chọn ứng viên có số bài đạt val cao nhất; hòa thì chọn bản tăng token ít hơn. Quy tắc cố định trước khi đo val.",
+  "simulation": {
+    "candidates": 5,
+    "command": "python tools/winners_curse.py",
+    "mean_best": 0.69013,
+    "tasks": 40,
+    "trials": 5000,
+    "true_rate": 0.6
+  },
+  "v0": {
+    "val": {
+      "n": 40,
+      "passed": 20
+    },
+    "val_b": {
+      "n": 20,
+      "passed": 7
+    }
+  },
+  "val_scores": {
+    "k1": 0.575,
+    "k2": 0.675,
+    "k3": 0.575,
+    "k4": 0.8,
+    "k5": 0.775
+  },
+  "workspace": "bản sao riêng, không ghi vào ledger core"
+}
